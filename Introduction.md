@@ -7,11 +7,13 @@ Stages in this project are as follows:
 1. Burn a lightweight RPi image to 16gb SD card (DietPi)
 2. Optimise/streamline the image (if needed)
 3. Add workhorse software/services to the image
-4. Create a tailored/themed OU desktop environment (using XFCE4)
-5. Add Docker desktop?
-6. Install TH's VCE container
-7. Any other bits n bobs??
-8. Re-roll the image (try and keep < 1gb)
-9. Re-burn the image
-10. Test
-11. Chill ;-)   
+4. Configure services
+5. Configure network
+6. Create a tailored/themed OU desktop environment (using XFCE4)
+7. Add Docker desktop?
+8. Install TH's VCE container
+9. Any other bits n bobs??
+10. Re-roll the image (try and keep < 1gb)
+11. Re-burn the image
+12. Test
+13. Sit on a beach, earning twenty percent
