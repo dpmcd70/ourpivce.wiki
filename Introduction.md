@@ -6,7 +6,7 @@ Stages in this project are as follows:
 
 1. Burn a lightweight RPi image to 16gb SD card (DietPi)
 2. Initial config
-3. Add workhorse software/services to the image
+3. Install software/services
 4. Configure services
 5. Configure network
 6. Create a tailored/themed OU desktop environment (using XFCE4)
