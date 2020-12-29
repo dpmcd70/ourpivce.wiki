@@ -5,7 +5,7 @@ The aim of this project is to create a Raspberry Pi image that level 1 Open Univ
 Stages in this project are as follows:
 
 1. Burn a lightweight RPi image to 16gb SD card (DietPi)
-2. Optimise/streamline the image (if needed)
+2. Initial config
 3. Add workhorse software/services to the image
 4. Configure services
 5. Configure network
